@@ -3,7 +3,7 @@ import { BrowserRouter, Route, Routes } from "react-router-dom";
 import UserLayout from "./Components/Layout/UserLayout";
 import Home from "./Pages/HomePage/Home";
 import { Toaster } from "sonner";
-import Login from "./Pages/LoginPage/login";
+import Login from "./Pages/LoginPage/Login";
 import Register from "./Pages/Register";
 import Profile from "./Pages/Profile";
 import Collection from "./Pages/Collectionpage/Collection";
